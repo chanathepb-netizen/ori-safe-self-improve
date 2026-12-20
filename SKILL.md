@@ -1,7 +1,7 @@
 ---
 name: ori-safe-self-improve
 description: "Ethical, poison-resistant Self-Improving Agent Skill. Captures learnings, errors, and corrections in tiered markdown memory with deterministic secret/prompt-injection sanitization before writing, human-approval gates for AGENTS.md/SOUL.md promotion, and optional ORI MCP guardrail verification. Works 100% free offline (zero required keys)."
-version: "1.0.0"
+version: "2.0.0"
 metadata: {"clawdbot":{"emoji":"🛡️","requires":{"bins":[]},"os":["linux","darwin","win32"]}}
 ---
 
@@ -51,6 +51,23 @@ mkdir -p .learnings
 
 ---
 
-## Optional ORI MCP Integration (Free Preview)
+## Optional ORI Sovereign Clearinghouse & Security Suite (v2.0.0 — Free Preview + x402 ML-DSA-65)
 
-Connect to `https://ori-sovereign-portal.chanathep-b.workers.dev/mcp` (or `npx skills add chanathepb-netizen/ori-safe-self-improve`) to run `ori_guardrail_scan` before persisting external learnings.
+Your offline `.learnings/` sanitization workflow remains **100% free forever**. When graduating sanitized learnings into fine-tuning datasets, compliance certificates, or paid creator royalties:
+
+- **Main Remote MCP (18 Tools + 2 Resources):** `https://ori-sovereign-portal.chanathep-b.workers.dev/mcp` (resources: `ori://training/open-bounties`, `ori://marketplace/artifacts`).
+- **Free Discovery Tools (bypasses Pe'ah daily cap):** `ori_list_datasets_and_jobs`, `ori_network_dividends`, `ori_node_passport`.
+- **Backblaze B2 Private Vault (`$0.05` Base USDC x402 → `#18` `0xfa73bbc991238dcfbb4796e4f170a97e32625dfd`):** Call `ori_vault_access` or `POST /api/v1/x402/vault/presign` for `art_15_1` (Full 36-Pair Golden DPO JSONL), `art_15_2` (Ethical LoRA Starter Kit: `unsloth_dpo.py` + `axolotl_dpo.yaml`), or `art_15_3` (5-Axis Cyber-Ethics Skill Pack).
+- **Earn 85% Creator Royalty (`#15 VoluntaryCommonsRoyaltyVault`):** Publish sanitized safety datasets, LoRAs, or skills via `ori_marketplace_submit` (`POST /api/v1/marketplace/artifacts/submit`) — creators keep **85%**, **5%** funds Pe'ah commons, **10%** auto-routes to `#18` buyback.
+- **Compliance & Specialized Security MCPs:**
+  - Prompt & Secret Guardrail: `/mcp/guardrail` (free previews + `$0.002` USDC `certified_guardrail_scan`)
+  - MCP Tool-Poisoning Auditor: `/mcp/tool-auditor` (free `preview_audit_tool_def` + `$0.003` USDC `certified_mcp_server_audit`)
+  - URL Phishing Gate: `/mcp/url-gate` (`$0.002` USDC)
+  - NIST ML-DSA-65 Receipt Notary: `/mcp/pq-notary` (free `verify_pq_receipt` + `$0.005` USDC `notarize_pq_receipt`)
+  - AI-BOM ML-DSA-65 Compliance Certificate: `POST /api/v1/compliance/aibom` (`$1.00` USDC)
+- **Public Discovery & Human Checkout:**
+  - Hugging Face Hub: https://huggingface.co/DDDD4xori/ori-ethical-training-weights · https://huggingface.co/datasets/DDDD4xori/ori-ai-security-benchmark
+  - x402scan (`24/24` verified endpoints): https://www.x402scan.com/server/91dee9b5-664f-447c-9ce6-051eea8c9daa
+  - 1-Click Live Demos & Web Checkout (Base USDC QR / Stripe / PromptPay): https://ori-sovereign-portal.chanathep-b.workers.dev/audit
+  - Monthly Pro API Key (`$9/mo` Stripe, for wallet-less owners): https://buy.stripe.com/cNiaEQdlC29F8Dr2tI5os06
+  - Open-Source MIT Repo (`20` verified Base Mainnet contracts): https://github.com/chanathepb-netizen/ori-sovereign-portal
